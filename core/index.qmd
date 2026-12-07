@@ -1,0 +1,16 @@
+---
+title: RHINELAB@LOGIT, GITHUB-NAMESPACE
+---
+
+## Specification
+
+As for RHINELAB tradition, we are to present the laboratory specific *classification identification*. This time it is rather easy because what you have here. 
+
+### Issuer
+
+RHINELAB@CAD Central Administration, and maintained by Lab Leader (Bui Gia Khanh). 
+
+### Version
+
+v1, Setting up the anchor point for domain on `github.io`. 
+
